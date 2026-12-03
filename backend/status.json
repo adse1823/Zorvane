@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T00:50:39Z",
+  "last_updated": "2026-12-03T05:59:35Z",
   "krita_libs": [
     "freetype",
     "lcms2",
@@ -35,7 +35,7 @@
     },
     "lcms2": {
       "name": "Little CMS",
-      "scorecard": 6.9,
+      "scorecard": 7,
       "criticality": null,
       "bus_factor_tier": 1,
       "open_cves": [],
@@ -64,7 +64,7 @@
       "name": "libtiff",
       "scorecard": 6.1,
       "criticality": null,
-      "bus_factor_tier": 2,
+      "bus_factor_tier": 1,
       "open_cves": [],
       "funding_url": null,
       "risk": "medium"
